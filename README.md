@@ -34,6 +34,15 @@ I am the sole author and copyright holder of these tools, having developed them 
 * **For engineers** who want to drastically improve the final accuracy of every unit by effortlessly incorporating every extra check measurement taken on-site (diagonals, orthogonal projections). Forget time-consuming CAD gymnastics trying to draw and reconcile conflicting diagonals by hand.
 * **For engineers** who—when dealing with repetitive floor layouts across multiple stories—want to run an **ultra-fast assembly line**: *"copy the Excel file of a solved unit → clear old distomat distances from the floor below → type in new ones → paste ready `XY` coordinates into CAD... copy–clear–type–paste, copy–clear–type–paste..."*
 
+<br>
+
+> **NOTE!** Under the hood, these are not ordinary spreadsheets, but complete computational systems combining modules built from complex, multi-layered logical architectures that execute fully automated workflows, including:
+> - **Full WLS estimation via matrix algebra** — from preliminary data analysis and approximate coordinate determination to comprehensive final statistical assessment.
+> - **Multi-domain estimations** — covering combined angular-linear networks, coordinate transformations, and observation equations determining instrumental errors (on-the-fly WLS calibration module).
+> - **Multi-threaded topological sorting** and aggregation of unorganized spatial point data.
+> - **Validation modules** — automated detection of gross errors (blunders) and structural data anomalies.
+> - **Report-first engineering** — the entire architecture is designed for maximum clarity, usability, and aesthetics of automated outputs, maintaining the highest standard of Excel Business Intelligence.
+
 ---
 
 ### ⬇️ Downloads & User Manuals
@@ -75,6 +84,15 @@ Jestem jedynym autorem oraz właścicielem praw majątkowych tych narzędzi, jak
 * **Dla inżynierów** chcących czuć wyraźnie mniejsze zmęczenie po całym dniu opracowywania lokali, wynikające z wyeliminowania dziesiątek mikrodecyzji geometrycznych w czasie pracy: *„jak domknąć...”*, *„czy na pewno dobrze to domknąłem...”*, *„ciekawe, czy jakbym inaczej domknął, to powierzchnia bardziej by się zgadzała...”* itd.
 * **Dla inżynierów** chcących drastycznie podnieść jakość końcowych wyników opracowania każdego lokalu poprzez dziecinnie łatwe uwzględnianie każdej pozyskanej w terenie dodatkowej miary wzmacniającej (przekątnej, rzutu ortogonalnego). Zapomnij o kolejnych, czasochłonnych gimnastykach w programie CAD: *„jak to wszystko wrysować i ze sobą wzajemnie pogodzić...”*
 * **Dla inżynierów** chcących w przypadku dużej powtarzalności lokali pomiędzy kolejnymi piętrami uruchomić **ultra-wydajną taśmę produkcyjną** do ich opracowywania: *„skopiuj Excela z opracowanym lokalem → usuń stare odległości z distomatu z niższego piętra → wpisz nowe → przeklej współrzędne do CAD-a... skopiuj–usuń–wpisz–przeklej, skopiuj–usuń–wpisz–przeklej...”*
+
+<br>
+
+> **UWAGA!** Pod maską nie znajdują się zwykłe arkusze kalkulacyjne, tylko systemy łączące moduły obliczeniowe zbudowane ze złożonych, wielowarstwowych konstrukcji logicznych, realizujących w pełni zautomatyzowane procesy, m.in.:
+> - **Pełnej estymacji WLS za pośrednictwem algebry macierzowej** — od analizy wstępnej, przez wyznaczanie współrzędnych przybliżonych, po pełną, końcową ocenę statystyczną procesów.
+> - **Estymacji różnego typu** — realizowanych zarówno w ramach układów kątowo-liniowych, transformacji współrzędnych, jak także równań wyznaczających błędy instrumentalne (moduł kalibracji WLS w locie).
+> - **Wielowątkowego, topologicznego porządkowania** i agregacji chaotycznych danych przestrzennych.
+> - **Walidacji danych** — detekcji błędów grubych i anomalii w strukturze danych.
+> - **Maksymalna czytelność i estetyka** — całość zorientowana jest na wygodę, użyteczność i wysoką estetykę zautomatyzowanych raportów, zachowując najwyższy standard excelowego Business Intelligence.
 
 ---
 
