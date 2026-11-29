@@ -25,7 +25,7 @@ I am the sole author and copyright holder of these tools, having developed them 
 * **For engineers** who want to turn a raw `.txt` coordinate file from a standard shaft survey into a **ready-to-submit technical report in 0.5 seconds**—complete with deviation tables, visual charts, and a full, professional technical description.
 * **For engineers** who want to instantly customize floor labels and switch between fitting methods on the fly: **isometric Helmert transformation**, **minimum deviation condition**, or **alignment to a selected reference floor**.
 
-*The output report worksheets are unlocked so that users can freely translate them into any language on their own, according to their specific regional needs.*
+*The output report worksheets are unlocked so that users can freely translate them into any language (and convert the metric results into feet and inches) on their own, according to their specific regional needs.*
 
 ### 2. Floor Area As-Built Survey — Network Adjustment Tool
 **Who is this tool for?**
