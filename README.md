@@ -61,7 +61,7 @@ More detailed descriptions of the tools along with step-by-step user guides are 
 
 🇵🇱 Darmowe, zaawansowane narzędzia obliczeniowe i raportujące w natywnym MS Excel dla geodetów, inżynierów budownictwa i architektów:  
 * **Opracowanie inwentaryzacji szybu windowego.xlsx** *(Automatyczne sortowanie, transformacja Helmerta i natychmiastowy raport)*  
-* **Wyrównanie pomiaru powierzchni użytkowej lokalu.xlsx** *(Ścisłe wyrównanie metodą najmn. kwadratów pomiarów z ręcznego dalmierza)*
+* **Wyrównanie pomiaru powierzchni użytkowej lokalu.xlsx** *(Ścisłe wyrównanie metodą najmniejszych kwadratów pomiarów z ręcznego dalmierza)*
 
 Zostawiając za sobą etap kariery zawodowej o nazwie *"geodezja"* na rzecz nowych wyzwań, chciałbym oddać w ręce szerokiego grona dwa najbardziej zaawansowane narzędzia obliczeniowe, jakie stworzyłem w MS Excel w ramach tej dyscypliny inżynieryjnej. Ja już z nich więcej nie skorzystam, a szkoda by było, żeby kurzyły się na dysku nieużywane, jeżeli komuś mogą się jeszcze przydać.
 
