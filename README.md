@@ -3,7 +3,7 @@
 * 📖 **[Floor Area As-Built Survey — Manual (PDF)](../../releases/download/v1.0/ENGLISH--Floor-area-as-built-survey--Network-Adjustment-Tool.pdf?raw=true)**
 <br>
 
-* 🇵🇱 **[Pobierz-Excele-POLSKIE.zip](../../releases/download/v1.0/Pobierz-Excele-POLSKIE.zip)** *(Kompletny polski pakiet: 3 arkusze`.xlsx`, 2 instrukcje`.pdf`)*
+* 🇵🇱 **[Pobierz-Excele-POLSKIE.zip](../../releases/download/v1.0/Pobierz-Excele-POLSKIE.zip)** *(Kompletny polski pakiet: 3 narzędzia`.xlsx`, 2 instrukcje`.pdf`)*
 * 📖 **[Inwentaryzacja szybu windowego — Instrukcja (PDF)](../../releases/download/v1.0/POLSKI--Opracowanie-inwentaryzacji-szybu-windowego.pdf?raw=true)**
 * 📖 **[Wyrównanie pomiaru powierzchni użytkowej lokalu — Instrukcja (PDF)](../../releases/download/v1.0/POLSKI--Wyrownanie-pomiaru-powierzchni-uzytkowej-lokalu.pdf?raw=true)**
 ---
