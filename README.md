@@ -1,10 +1,22 @@
+* 🇬🇧 **[Download-Excels-ENGLISH.zip](../../releases/download/v1.0/Download-Excels-ENGLISH.zip)** *(Complete English package: 3`.xlsx` tools, 2`.pdf` manuals)*
+* 📖 **[Elevator Shaft As-Built Survey — Manual (PDF)](../../releases/download/v1.0/ENGLISH--Elevator-shaft-as-built-survey--Processing-Tool.pdf?raw=true)**
+* 📖 **[Floor Area As-Built Survey — Manual (PDF)](../../releases/download/v1.0/ENGLISH--Floor-area-as-built-survey--Network-Adjustment-Tool.pdf?raw=true)**
+<br>
+
+* 🇵🇱 **[Pobierz-Excele-POLSKIE.zip](../../releases/download/v1.0/Pobierz-Excele-POLSKIE.zip)** *(Kompletny polski pakiet: 3 arkusze`.xlsx`, 2 instrukcje`.pdf`)*
+* 📖 **[Inwentaryzacja szybu windowego — Instrukcja (PDF)](../../releases/download/v1.0/POLSKI--Opracowanie-inwentaryzacji-szybu-windowego.pdf?raw=true)**
+* 📖 **[Wyrównanie pomiaru powierzchni użytkowej lokalu — Instrukcja (PDF)](../../releases/download/v1.0/POLSKI--Wyrownanie-pomiaru-powierzchni-uzytkowej-lokalu.pdf?raw=true)**
+---
+<br>
+
 # Native-Excel-Geodetic-Analytics
-Free, advanced native MS Excel computational &amp; reporting tools (0% VBA) for surveyors, geodetic & civil engineers, architects.
 
 <img width="1493" height="900" alt="obraz" src="https://github.com/user-attachments/assets/bd11c69e-6c6f-4fc4-a587-f6dfc47bf047" />
 
 <p align="right">
   <sub>🇵🇱 <a href="#analityka-geodezyjna-w-natywnym-ms-excel">Polski opis patrz niżej ↓</a></sub></p>
+
+🇬🇧 Free, advanced native MS Excel computational &amp; reporting tools for surveyors, geodetic & civil engineers, architects. **0% VBA macros** — full compatibility from Excel 2007 to Microsoft 365, zero IT security blocks:
 
 * **Elevator shaft as-built survey - Processing Tool.xlsx** *(Auto-sorting, Helmert transformation & Instant report)*  
 
@@ -13,8 +25,6 @@ Free, advanced native MS Excel computational &amp; reporting tools (0% VBA) for 
 Leaving behind a career chapter called *"geodesy"* in favor of new challenges, I would like to put into the hands of a wider community the two most advanced computational tools I built in MS Excel within this engineering discipline. I will no longer be using them myself, and it would be a shame to let them gather dust on a hard drive unused if they can still make someone else's work easier. 
 
 I am the sole author and copyright holder of these tools, having developed them entirely on my own many years ago, strictly in my personal time. I am releasing them free of charge under the **MIT License**. Depending on the project, both tools have completely or largely replaced traditional production methods wherever they were deployed—proven across hundreds of successful elevator shaft inspections and literally tens of thousands of adjusted floor plans over the past decade.
-
-*100% native MS Excel formulas, **0% VBA macros** — full compatibility from Excel 2007 to Microsoft 365, zero IT security blocks.*
 
 ---
 
@@ -45,29 +55,22 @@ I am the sole author and copyright holder of these tools, having developed them 
 
 ---
 
-### ⬇️ Downloads & User Manuals
-More detailed descriptions of the tools along with step-by-step user guides are available in the attached PDF manuals:
-
-* 🇬🇧 **[Download-Excels-ENGLISH.zip](../../releases/download/v1.0/Download-Excels-ENGLISH.zip)** *(Complete English package: 3`.xlsx` tools, 2`.pdf` manuals)*
-* 📖 **[Elevator Shaft As-Built Survey — Manual (PDF)](../../releases/download/v1.0/ENGLISH--Elevator-shaft-as-built-survey--Processing-Tool.pdf?raw=true)**
-* 📖 **[Floor Area As-Built Survey — Manual (PDF)](../../releases/download/v1.0/ENGLISH--Floor-area-as-built-survey--Network-Adjustment-Tool.pdf?raw=true)**
-
 `#elevator-shaft-survey` `#lift-shaft-inspection` `#floor-area-survey` `#as-built-survey` `#geodesy` `#land-surveying` `#engineering-surveying` `#civil-engineering` `#architecture` `#construction` `#total-station` `#optical-plummet` `#laser-plummet` `#distomat` `#laser-distance-meter` `#automation` `#MS-Excel` `#zero-VBA` `#least-squares-adjustment` `#Helmert-transformation` `#CAD` `#instant-reporting` `#smart-reporting`
 
 ---
----
+
+<br>
 
 # Analityka Geodezyjna w Natywnym MS Excel
 
-🇵🇱 Darmowe, zaawansowane narzędzia obliczeniowe i raportujące w natywnym MS Excel dla geodetów, inżynierów budownictwa i architektów:  
+🇵🇱 Darmowe, zaawansowane narzędzia obliczeniowe i raportujące w natywnym MS Excel dla geodetów, inżynierów budownictwa i architektów. **0% makr VBA** — pełna zgodność od Excela 2007 po Microsoft 365, zero blokad ze strony działów IT:
+
 * **Opracowanie inwentaryzacji szybu windowego.xlsx** *(Automatyczne sortowanie, transformacja Helmerta i natychmiastowy raport)*  
 * **Wyrównanie pomiaru powierzchni użytkowej lokalu.xlsx** *(Ścisłe wyrównanie metodą najmniejszych kwadratów pomiarów z ręcznego dalmierza)*
 
 Zostawiając za sobą etap kariery zawodowej o nazwie *"geodezja"* na rzecz nowych wyzwań, chciałbym oddać w ręce szerokiego grona dwa najbardziej zaawansowane narzędzia obliczeniowe, jakie stworzyłem w MS Excel w ramach tej dyscypliny inżynieryjnej. Ja już z nich więcej nie skorzystam, a szkoda by było, żeby kurzyły się na dysku nieużywane, jeżeli komuś mogą się jeszcze przydać.
 
 Jestem jedynym autorem oraz właścicielem praw majątkowych tych narzędzi, jako że stworzyłem je w pełni samodzielnie wiele lat temu, wyłącznie w swoim czasie prywatnym. Udostępniam je bezpłatnie w ramach warunków **licencji MIT**. Oba narzędzia w zależności od przypadku całkowicie lub w większości wyparły inne metody produkcji w miejscach, gdzie zostały wdrożone. W przebiegu ostatniej dekady doczekały się one grubych setek owocnych użyć w przypadku Excela do szybów windowych oraz ciężkich do oszacowania, już w zasadzie dziesiątek tysięcy, owocnie opracowanych lokali w przypadku drugiego Excela.
-
-*100% natywnych formuł MS Excel, **0% makr VBA** — pełna zgodność od Excela 2007 po Microsoft 365, zero blokad ze strony działów IT.*
 
 ---
 
@@ -96,11 +99,4 @@ Jestem jedynym autorem oraz właścicielem praw majątkowych tych narzędzi, jak
 
 ---
 
-### ⬇️ Pliki do pobrania i instrukcje obsługi
-Dokładniejszy opis udostępnionych narzędzi wraz z instrukcją użytkowania znajdują się w załączonych plikach PDF:
-
-* 🇵🇱 **[Pobierz-Excele-POLSKIE.zip](../../releases/download/v1.0/Pobierz-Excele-POLSKIE.zip)** *(Kompletny polski pakiet: 3 arkusze`.xlsx`, 2 instrukcje`.pdf`)*
-* 📖 **[Inwentaryzacja szybu windowego — Instrukcja (PDF)](../../releases/download/v1.0/POLSKI--Opracowanie-inwentaryzacji-szybu-windowego.pdf?raw=true)**
-* 📖 **[Wyrównanie pomiaru powierzchni użytkowej lokalu — Instrukcja (PDF)](../../releases/download/v1.0/POLSKI--Wyrownanie-pomiaru-powierzchni-uzytkowej-lokalu.pdf?raw=true)**
-
-`#narzędzie-do-opracowywania-inwentaryzacji-szybu-windowego` `#narzędzie-do-opracowywania-inwentaryzacji-powierzchni-użytkowej` `#szyb-windowy` `#szacht-windowy` `#powierzchnia-użytkowa` `#powierzchnia-lokalu` `#inwentaryzacja` `#inwentaryzacja-powykonawcza` `#geodezja` `#miernictwo` `#architektura` `#budownictwo` `#inżynieria` `#tachimetr` `#pionownik-optyczny` `#pionownik-laserowy` `#distomat` `#automatyzacja` `#MS-Excel` `#bez-VBA` `#opracowywanie-pomiarów` `#opracowywanie-inwentaryzacji` `#wyrównanie-ścisłe` `#metoda-najmniejszych-kwadratów` `#transformacja-Helmerta` `#CAD` `#błyskawiczne-raportowanie` `#inteligentne-raportowanie`
+`#narzedzie-do-opracowywania-inwentaryzacji-szybu-windowego` `#narzedzie-do-opracowywania-inwentaryzacji-powierzchni-uzytkowej` `#szyb-windowy` `#szacht-windowy` `#powierzchnia-uzytkowa` `#powierzchnia-lokalu` `#inwentaryzacja` `#inwentaryzacja-powykonawcza` `#geodezja` `#miernictwo` `#architektura` `#budownictwo` `#inżynieria` `#tachimetr` `#pionownik-optyczny` `#pionownik-laserowy` `#distomat` `#automatyzacja` `#MS-Excel` `#0-VBA` `#opracowywanie-pomiarow` `#opracowywanie-inwentaryzacji` `#wyrownanie-scisle` `#metoda-najmniejszych-kwadratow` `#transformacja-Helmerta` `#CAD` `#blyskawiczne-raportowanie` `#inteligentne-raportowanie`
