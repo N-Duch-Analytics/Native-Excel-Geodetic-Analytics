@@ -16,7 +16,7 @@
 <p align="right">
   <sub>🇵🇱 <a href="#analityka-geodezyjna-w-natywnym-ms-excel">Polski opis patrz niżej ↓</a></sub></p>
 
-🇬🇧 Free, advanced native MS Excel computational &amp; reporting tools for surveyors, geodetic & civil engineers, architects. **0% VBA macros** — full compatibility from Excel 2007 to Microsoft 365, zero IT security blocks:
+🇬🇧 Free, advanced native MS Excel computational &amp; reporting tools for surveyors, geodetic & civil engineers, architects, interior designers and property valuers. **0% VBA macros** — full compatibility from Excel 2007 to Microsoft 365, zero IT security blocks:
 
 * **Elevator shaft as-built survey - Processing Tool.xlsx** *(Auto-sorting, Helmert transformation & Instant report)*  
 
@@ -55,7 +55,7 @@ I am the sole author and copyright holder of these tools, having developed them 
 
 ---
 
-`#elevator-shaft-survey` `#lift-shaft-inspection` `#floor-area-survey` `#as-built-survey` `#geodesy` `#land-surveying` `#engineering-surveying` `#civil-engineering` `#architecture` `#construction` `#total-station` `#optical-plummet` `#laser-plummet` `#distomat` `#laser-distance-meter` `#automation` `#MS-Excel` `#zero-VBA` `#least-squares-adjustment` `#Helmert-transformation` `#CAD` `#instant-reporting` `#smart-reporting`
+`#elevator-shaft` `#lift-shaft` `#floor-area` `#as-built-survey` `#geodesy` `#land-surveying` `#engineering-surveying` `#civil-engineering` `#architecture` `#total-station` `#optical-plummet` `#laser-plummet` `#disto` `#laser-distance-meter` `#automation` `#MS-Excel` `#zero-VBA` `#least-squares-adjustment` `#Helmert-transformation` `#CAD` `#instant-reporting` `#smart-reporting`
 
 ---
 
@@ -63,7 +63,7 @@ I am the sole author and copyright holder of these tools, having developed them 
 
 # Analityka Geodezyjna w Natywnym MS Excel
 
-🇵🇱 Darmowe, zaawansowane narzędzia obliczeniowe i raportujące w natywnym MS Excel dla geodetów, inżynierów budownictwa i architektów. **0% makr VBA** — pełna zgodność od Excela 2007 po Microsoft 365, zero blokad ze strony działów IT:
+🇵🇱 Darmowe, zaawansowane narzędzia obliczeniowe i raportujące w natywnym MS Excel dla geodetów, inżynierów budownictwa, architektów, projektantów wnętrz czy też rzeczoznawców majątkowych. **0% makr VBA** — pełna zgodność od Excela 2007 po Microsoft 365, zero blokad ze strony działów IT:
 
 * **Opracowanie inwentaryzacji szybu windowego.xlsx** *(Automatyczne sortowanie, transformacja Helmerta i natychmiastowy raport)*  
 * **Wyrównanie pomiaru powierzchni użytkowej lokalu.xlsx** *(Ścisłe wyrównanie metodą najmniejszych kwadratów pomiarów z ręcznego dalmierza)*
@@ -99,4 +99,4 @@ Jestem jedynym autorem oraz właścicielem praw majątkowych tych narzędzi, jak
 
 ---
 
-`#narzedzie-do-opracowywania-inwentaryzacji-szybu-windowego` `#narzedzie-do-opracowywania-inwentaryzacji-powierzchni-uzytkowej` `#szyb-windowy` `#szacht-windowy` `#powierzchnia-uzytkowa` `#powierzchnia-lokalu` `#inwentaryzacja` `#inwentaryzacja-powykonawcza` `#geodezja` `#miernictwo` `#architektura` `#budownictwo` `#inżynieria` `#tachimetr` `#pionownik-optyczny` `#pionownik-laserowy` `#distomat` `#automatyzacja` `#MS-Excel` `#0-VBA` `#opracowywanie-pomiarow` `#opracowywanie-inwentaryzacji` `#wyrownanie-scisle` `#metoda-najmniejszych-kwadratow` `#transformacja-Helmerta` `#CAD` `#blyskawiczne-raportowanie` `#inteligentne-raportowanie`
+`#szyb-windowy` `#szacht-windowy` `#powierzchnia-uzytkowa` `#powierzchnia-lokalu` `#inwentaryzacja` `#inwentaryzacja-powykonawcza` `#geodezja` `#pomiar` `#architektura` `#budownictwo` `#inżynieria` `#tachimetr` `#pionownik-optyczny` `#pionownik-laserowy` `#distomat` `#automatyzacja` `#MS-Excel` `#0-VBA` `#wyrownanie-scisle` `#metoda-najmniejszych-kwadratow` `#transformacja-Helmerta` `#CAD` `#blyskawiczne-raportowanie` `#inteligentne-raportowanie`
