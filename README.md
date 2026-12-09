@@ -30,19 +30,19 @@ I am the sole author and copyright holder of these tools, having developed them 
 
 ### 1. Elevator Shaft As-Built Survey — Processing Tool
 **Who is this tool for?**
-* **For engineers** who want to process either one, or **two classic surveying philosophies simultaneously**: 4 or 8 survey points per floor (measuring shaft corners or walls—using a total station or optical/laser plummet).
-* **For engineers** who want a tool that **automatically sorts raw survey points by floor and corner in half a second**.
-* **For engineers** who want to turn a raw `.txt` coordinate file from a standard shaft survey into a **ready-to-submit technical report in 0.5 seconds**—complete with deviation tables, visual charts, and a full, professional technical description.
-* **For engineers** who want to instantly customize floor labels and switch between fitting methods on the fly: **isometric Helmert transformation**, **minimum deviation condition**, or **alignment to a selected reference floor**.
+* **For professionals** who want to process either one, or **two classic surveying philosophies simultaneously**: 4 or 8 survey points per floor (measuring shaft corners or walls—using a total station or optical/laser plummet).
+* **For professionals** who want a tool that **automatically sorts raw survey points by floor and corner in half a second**.
+* **For professionals** who want to turn a raw `.txt` coordinate file from a standard shaft survey into a **ready-to-submit technical report in 0.5 seconds**—complete with deviation tables, visual charts, and a full, professional technical description.
+* **For professionals** who want to instantly customize floor labels and switch between fitting methods on the fly: **isometric Helmert transformation**, **minimum deviation condition**, or **alignment to a selected reference floor**.
 
 *The output report worksheets are unlocked so that users can freely translate them into any language (and convert the metric results into feet and inches) on their own, according to their specific regional needs.*
 
 ### 2. Floor Area As-Built Survey — Network Adjustment Tool
 **Who is this tool for?**
-* **For engineers** who want to eliminate manual, arbitrary (*"tarot-card guesswork"*) polyline closing in CAD from laser distance meter (distomat) measurements, gaining all the benefits of **rigorous least squares (WLS) network adjustment**.
-* **For engineers** who want to finish a full day of processing floor plans **significantly less exhausted**, by eliminating dozens of geometric micro-decisions along the way: *"how should I close this..."*, *"did I close it accurately enough..."*, *"would the area match better if I nudged that corner..."*
-* **For engineers** who want to drastically improve the final accuracy of every unit by effortlessly incorporating every extra check measurement taken on-site (diagonals, orthogonal projections). Forget time-consuming CAD gymnastics trying to draw and reconcile conflicting diagonals by hand.
-* **For engineers** who—when dealing with repetitive floor layouts across multiple stories—want to run an **ultra-fast assembly line**: *"copy the Excel file of a solved unit → clear old distomat distances from the floor below → type in new ones → paste ready `XY` coordinates into CAD... copy–clear–type–paste, copy–clear–type–paste..."*
+* **For professionals** who want to eliminate manual, arbitrary (*"tarot-card guesswork"*) polyline closing in CAD from laser distance meter (distomat) measurements, gaining all the benefits of **rigorous least squares (WLS) network adjustment**.
+* **For professionals** who want to finish a full day of processing floor plans **significantly less exhausted**, by eliminating dozens of geometric micro-decisions along the way: *"how should I close this..."*, *"did I close it accurately enough..."*, *"would the area match better if I nudged that corner..."*
+* **For professionals** who want to drastically improve the final accuracy of every unit by effortlessly incorporating every extra check measurement taken on-site (diagonals, orthogonal projections). Forget time-consuming CAD gymnastics trying to draw and reconcile conflicting diagonals by hand.
+* **For professionals** who—when dealing with repetitive floor layouts across multiple stories—want to run an **ultra-fast assembly line**: *"copy the Excel file of a solved unit → clear old distomat distances from the floor below → type in new ones → paste ready `XY` coordinates into CAD... copy–clear–type–paste, copy–clear–type–paste..."*
 
 <br>
 
@@ -76,17 +76,17 @@ Jestem jedynym autorem oraz właścicielem praw majątkowych tych narzędzi, jak
 
 ### 1. Excel do opracowywania inwentaryzacji szybu windowego
 **Dla kogo jest to narzędzie?**
-* **Dla inżynierów** chcących uwzględniać w obliczeniach jedną lub **jednocześnie dwie różne, klasyczne filozofie pomiarowe**: po 4 lub po 8 pikiet na kondygnację (czyli pomiar narożników lub ścian — tachimetrem lub pionownikiem).
-* **Dla inżynierów** chcących narzędzia, które **automatycznie, w pół sekundy samodzielnie rozdzieli pikiety pomiarowe po piętrach i narożnikach**.
-* **Dla inżynierów** chcących plik tekstowy (`.txt`) zawierający surowe dane z klasycznego pomiaru szybu windowego zamieniać **w pół sekundy w gotowy raport**, zawierający tabelę i wykresy odchyłek oraz pełen, profesjonalny opis techniczny.
-* **Dla inżynierów** chcących w tak przygotowanym raporcie uwzględniać od ręki specyficzne oznaczenia pomierzonych poziomów oraz wybraną metodę wpasowania: **izometryczną Helmerta**, **z warunkiem najmniejszej odchyłki** lub **dopasowując do wybranego poziomu**.
+* **Dla profesjonalistów** chcących uwzględniać w obliczeniach jedną lub **jednocześnie dwie różne, klasyczne filozofie pomiarowe**: po 4 lub po 8 pikiet na kondygnację (czyli pomiar narożników lub ścian — tachimetrem lub pionownikiem).
+* **Dla profesjonalistów** chcących narzędzia, które **automatycznie, w pół sekundy samodzielnie rozdzieli pikiety pomiarowe po piętrach i narożnikach**.
+* **Dla profesjonalistów** chcących plik tekstowy (`.txt`) zawierający surowe dane z klasycznego pomiaru szybu windowego zamieniać **w pół sekundy w gotowy raport**, zawierający tabelę i wykresy odchyłek oraz pełen, profesjonalny opis techniczny.
+* **Dla profesjonalistów** chcących w tak przygotowanym raporcie uwzględniać od ręki specyficzne oznaczenia pomierzonych poziomów oraz wybraną metodę wpasowania: **izometryczną Helmerta**, **z warunkiem najmniejszej odchyłki** lub **dopasowując do wybranego poziomu**.
 
 ### 2. Excel do ścisłego wyrównywania pomiaru powierzchni użytkowej
 **Dla kogo jest to narzędzie?**
-* **Dla inżynierów** chcących wyeliminować ręczne, uznaniowe (*„tarociarskie”*) domykanie polilinii w CAD z klasycznego pomiaru powierzchni użytkowej distomatem, na rzecz wszystkich korzyści wynikających z zastosowania do tego celu **ścisłej estymacji metodą najmniejszych kwadratów**.
-* **Dla inżynierów** chcących czuć wyraźnie mniejsze zmęczenie po całym dniu opracowywania lokali, wynikające z wyeliminowania dziesiątek mikrodecyzji geometrycznych w czasie pracy: *„jak domknąć...”*, *„czy na pewno dobrze to domknąłem...”*, *„ciekawe, czy jakbym inaczej domknął, to powierzchnia bardziej by się zgadzała...”* itd.
-* **Dla inżynierów** chcących drastycznie podnieść jakość końcowych wyników opracowania każdego lokalu poprzez dziecinnie łatwe uwzględnianie każdej pozyskanej w terenie dodatkowej miary wzmacniającej (przekątnej, rzutu ortogonalnego). Zapomnij o kolejnych, czasochłonnych gimnastykach w programie CAD: *„jak to wszystko wrysować i ze sobą wzajemnie pogodzić...”*
-* **Dla inżynierów** chcących w przypadku dużej powtarzalności lokali pomiędzy kolejnymi piętrami uruchomić **ultra-wydajną taśmę produkcyjną** do ich opracowywania: *„skopiuj Excela z opracowanym lokalem → usuń stare odległości z distomatu z niższego piętra → wpisz nowe → przeklej współrzędne do CAD-a... skopiuj–usuń–wpisz–przeklej, skopiuj–usuń–wpisz–przeklej...”*
+* **Dla profesjonalistów** chcących wyeliminować ręczne, uznaniowe (*„tarociarskie”*) domykanie polilinii w CAD z klasycznego pomiaru powierzchni użytkowej distomatem, na rzecz wszystkich korzyści wynikających z zastosowania do tego celu **ścisłej estymacji metodą najmniejszych kwadratów**.
+* **Dla profesjonalistów** chcących czuć wyraźnie mniejsze zmęczenie po całym dniu opracowywania lokali, wynikające z wyeliminowania dziesiątek mikrodecyzji geometrycznych w czasie pracy: *„jak domknąć...”*, *„czy na pewno dobrze to domknąłem...”*, *„ciekawe, czy jakbym inaczej domknął, to powierzchnia bardziej by się zgadzała...”* itd.
+* **Dla profesjonalistów** chcących drastycznie podnieść jakość końcowych wyników opracowania każdego lokalu poprzez dziecinnie łatwe uwzględnianie każdej pozyskanej w terenie dodatkowej miary wzmacniającej (przekątnej, rzutu ortogonalnego). Zapomnij o kolejnych, czasochłonnych gimnastykach w programie CAD: *„jak to wszystko wrysować i ze sobą wzajemnie pogodzić...”*
+* **Dla profesjonalistów** chcących w przypadku dużej powtarzalności lokali pomiędzy kolejnymi piętrami uruchomić **ultra-wydajną taśmę produkcyjną** do ich opracowywania: *„skopiuj Excela z opracowanym lokalem → usuń stare odległości z distomatu z niższego piętra → wpisz nowe → przeklej współrzędne do CAD-a... skopiuj–usuń–wpisz–przeklej, skopiuj–usuń–wpisz–przeklej...”*
 
 <br>
 
