@@ -1,13 +1,13 @@
-* 🇬🇧 **[Download-Excels-ENGLISH.zip](../../releases/download/v1.0/Download-Excels-ENGLISH.zip)** *(Complete English package: 3`.xlsx` tools, 2`.pdf` manuals)*
-* 📖 **[Elevator Shaft As-Built Survey — Manual (PDF)](../../releases/download/v1.0/ENGLISH--Elevator-shaft-as-built-survey--Processing-Tool.pdf?raw=true)**
-* 📖 **[Floor Area As-Built Survey — Manual (PDF)](../../releases/download/v1.0/ENGLISH--Floor-area-as-built-survey--Network-Adjustment-Tool.pdf?raw=true)**
+* 🇬🇧 **[Download Excels ENGLISH (zip)](../../releases/download/v1.0/Download-Excels-ENGLISH.zip)** *(Complete English package: `.xlsx` files & `.pdf` full manuals)*
 <br>
 
-* 🇵🇱 **[Pobierz-Excele-POLSKIE.zip](../../releases/download/v1.0/Pobierz-Excele-POLSKIE.zip)** *(Kompletny polski pakiet: 3 narzędzia`.xlsx`, 2 instrukcje`.pdf`)*
-* 📖 **[Inwentaryzacja szybu windowego — Instrukcja (PDF)](../../releases/download/v1.0/POLSKI--Opracowanie-inwentaryzacji-szybu-windowego.pdf?raw=true)**
-* 📖 **[Wyrównanie pomiaru powierzchni użytkowej lokalu — Instrukcja (PDF)](../../releases/download/v1.0/POLSKI--Wyrownanie-pomiaru-powierzchni-uzytkowej-lokalu.pdf?raw=true)**
----
+* 🇵🇱 **[Pobierz Excele POLSKIE (zip)](../../releases/download/v1.0/Pobierz-Excele-POLSKIE.zip)** *(Kompletny polski pakiet:  pliki`.xlsx` oraz pełne instrukcje`.pdf`)*
 <br>
+
+* 📚 **[Multilingual Printable Quick Manuals (zip)](../../releases/download/v1.0/Multilingual-Printable-Quick-Manuals.zip?raw=true)** *(Printable practical `.pdf` abridged versions from the user guides in 20 languages: 🇬🇧 🇪🇸 🇵🇹 🇫🇷 🇮🇹 🇩🇪 🇳🇱 🇩🇰 🇳🇴 🇫🇮 🇸🇪 🇱🇹 🇵🇱 🇨🇿 🇭🇷 🇭🇺 🇷🇴 🇬🇷 🇰🇷 🇯🇵)*
+<br>
+
+---
 
 # Native-Excel-Geodetic-Analytics
 
@@ -99,4 +99,4 @@ Jestem jedynym autorem oraz właścicielem praw majątkowych tych narzędzi, jak
 
 ---
 
-`#szyb-windowy` `#szacht-windowy` `#powierzchnia-uzytkowa` `#powierzchnia-lokalu` `#inwentaryzacja` `#inwentaryzacja-powykonawcza` `#geodezja` `#pomiar` `#architektura` `#budownictwo` `#inżynieria` `##projektowanie-wnetrz` `#wycena-nieruchomosci` `#tachimetr` `#pionownik-optyczny` `#pionownik-laserowy` `#distomat` `#automatyzacja` `#MS-Excel` `#0-VBA` `#wyrownanie-scisle` `#metoda-najmniejszych-kwadratow` `#transformacja-Helmerta` `#CAD` `#blyskawiczne-raportowanie` `#inteligentne-raportowanie`
+`#szyb-windowy` `#szacht-windowy` `#powierzchnia-uzytkowa` `#powierzchnia-lokalu` `#inwentaryzacja` `#inwentaryzacja-powykonawcza` `#geodezja` `#pomiar` `#architektura` `#budownictwo` `#inżynieria` `#projektowanie-wnetrz` `#wycena-nieruchomosci` `#tachimetr` `#pionownik-optyczny` `#pionownik-laserowy` `#distomat` `#automatyzacja` `#MS-Excel` `#0-VBA` `#wyrownanie-scisle` `#metoda-najmniejszych-kwadratow` `#transformacja-Helmerta` `#CAD` `#blyskawiczne-raportowanie` `#inteligentne-raportowanie`
