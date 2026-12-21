@@ -55,7 +55,7 @@ I am the sole author and copyright holder of these tools, having developed them 
 
 ---
 
-`#elevator-shaft` `#lift-shaft` `#floor-area` `#as-built-survey` `#geodesy` `#land-surveying` `#engineering-surveying` `#civil-engineering` `#architecture` `#interior-design` `#property-valuation` `#total-station` `#optical-plummet` `#laser-plummet` `#disto` `#laser-distance-meter` `#automation` `#MS-Excel` `#zero-VBA` `#least-squares-adjustment` `#Helmert-transformation` `#CAD` `#instant-reporting` `#smart-reporting`
+`#elevator-shaft` `#lift-shaft` `#floor-area` `#floor-plan` `#as-built-survey` `#geodesy` `#land-surveying` `#engineering-surveying` `#civil-engineering` `#architecture` `#interior-design` `#property-valuation` `#total-station` `#optical-plummet` `#laser-plummet` `#disto` `#laser-distance-meter` `#CAD`
 
 ---
 
@@ -99,4 +99,4 @@ Jestem jedynym autorem oraz właścicielem praw majątkowych tych narzędzi, jak
 
 ---
 
-`#szyb-windowy` `#szacht-windowy` `#powierzchnia-uzytkowa` `#powierzchnia-lokalu` `#inwentaryzacja` `#inwentaryzacja-powykonawcza` `#geodezja` `#pomiar` `#architektura` `#budownictwo` `#inżynieria` `#projektowanie-wnetrz` `#wycena-nieruchomosci` `#tachimetr` `#pionownik-optyczny` `#pionownik-laserowy` `#distomat` `#automatyzacja` `#MS-Excel` `#0-VBA` `#wyrownanie-scisle` `#metoda-najmniejszych-kwadratow` `#transformacja-Helmerta` `#CAD` `#blyskawiczne-raportowanie` `#inteligentne-raportowanie`
+`#szyb-windowy` `#szacht-windowy` `#powierzchnia-uzytkowa` `#powierzchnia-lokalu` `#inwentaryzacja` `#inwentaryzacja-powykonawcza` `#geodezja` `#pomiar` `#architektura` `#budownictwo` `#inżynieria` `#projektowanie-wnetrz` `#wycena-nieruchomosci` `#tachimetr` `#pionownik-optyczny` `#pionownik-laserowy` `#distomat` `#CAD`
